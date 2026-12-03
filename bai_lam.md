@@ -1,8 +1,8 @@
 # Bài làm Applied AI
 
-Họ tên:
-Mã sinh viên:
-Lớp: HN-KS24-CNTT1
+Họ tên: Atmin Trần
+Mã sinh viên: B24DTCN098
+Lớp: CNTT1
 Repository: https://github.com/duongtran1702/HN_KS24_CNTT1_AppliedAI_DanhGiaNangLuc
 Công cụ AI đã dùng (ví dụ ChatGPT, Gemini, Claude, Copilot): Antigravity (Gemini)
 
